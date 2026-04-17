@@ -1,0 +1,24 @@
+{
+  "name": "pi-cat-whimsical",
+  "version": "0.1.0",
+  "description": "A pi extension that renders cat-life working messages with a multilingual settings panel.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lulucatdev/pi-cat-whimsical.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*"
+  }
+}
